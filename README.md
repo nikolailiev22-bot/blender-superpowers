@@ -6,6 +6,19 @@ Give your coding agent a Blender scene and a brief. It can work on a copy in the
 
 Start with [Blender Director](blender-director/SKILL.md) for a project that spans several steps. Use [Blender Core](blender-core/SKILL.md) to find a tool or check your Blender installation.
 
+## Courtyard study
+
+<p align="center">
+  <img src="examples/courtyard.png" width="100%" alt="Sunlit courtyard with a mature tree, park bench and brick apartments">
+  <br>
+  <img src="examples/bench.png" width="49%" alt="Grass-level view across the lawn toward the bench and apartments">
+  <img src="examples/brickwork.png" width="49%" alt="Close view of brickwork, stone trim and paving along the building">
+</p>
+
+**Three views of one environment, rendered in Blender Cycles.** The wide shot shows how the tree shades the lawn. The low angle brings the grass into focus, and the close-up shows the transition from brick to stone to paving.
+
+Explore [environment building](blender-environment-kits/SKILL.md), [camera framing](blender-camera-framing/SKILL.md) and [materials](blender-pbr-materials/SKILL.md).
+
 ## Two prompts to try
 
 ### Animate a desk fan
