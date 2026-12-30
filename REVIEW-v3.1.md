@@ -29,4 +29,4 @@
 
 ## Limits
 
-Tested on Linux with Blender 5.3.1. Windows path conversion used simulated inputs. No native Windows or macOS run, GPU or full EEVEE suite, exhaustive ship/weather render, full upstream test suite or validation of every third-party claim. Existing v3 observations in the README remain the original author's notes. Use the pack tests on each supported Blender installation before rollout.
+Tested on Linux with Blender 5.3.1. Windows path conversion used simulated inputs. No native Windows or macOS run, GPU or full EEVEE suite, exhaustive ship/weather render, full upstream test suite or validation of every third-party claim. Existing v3 observations in [the pack guide](PACK-GUIDE.md) remain the original author's notes. Use the pack tests on each supported Blender installation before rollout.

@@ -6,7 +6,7 @@ Start with [the review and test results](REVIEW-v3.1.md). For a specific task, c
 
 ## Use the unpacked copy
 
-Keep the skill directories together for automatic tool discovery. The pack runs directly from an extracted folder. It does not need to be installed as a Blender add-on. From the directory containing this README, use a host Python 3.9+ interpreter and Blender on the executable search path. Set `BLENDER_EXE` to an absolute executable path when choosing between installations.
+Keep the skill directories together for automatic tool discovery. The pack runs directly from an extracted folder. It does not need to be installed as a Blender add-on. From the directory containing this guide, use a host Python 3.9+ interpreter and Blender on the executable search path. Set `BLENDER_EXE` to an absolute executable path when choosing between installations.
 
 ```bash
 export SKILLS_DIR="$PWD"
@@ -18,7 +18,7 @@ python3 "$SKILLS_DIR/blender-core/tests/check_pack.py" --smoke
 
 In PowerShell set `$env:SKILLS_DIR = (Get-Location).Path` and use `python "$env:SKILLS_DIR/blender-core/tests/check_pack.py" --smoke`. Add `--tools` to start Blender once per registered tool and check its help parser. Run these checks on the full extracted pack. The bundled tests start fresh background sessions and create temporary files.
 
-For a project-specific agent installation, copy the individual skill folders into the skills directory used by that agent. Preserve the README and source notices. Existing examples with `.claude/skills/` assume that project location. Substitute the absolute path to the folder holding the skills for other installations. Compare any same-named local versions before replacing them. Each skill now has an agent descriptor.
+For a project-specific agent installation, copy the individual skill folders into the skills directory used by that agent. Preserve PACK-GUIDE.md and the source notices. Existing examples with `.claude/skills/` assume that project location. Substitute the absolute path to the folder holding the skills for other installations. Compare any same-named local versions before replacing them. Each skill now has an agent descriptor.
 
 ## Shortcuts
 

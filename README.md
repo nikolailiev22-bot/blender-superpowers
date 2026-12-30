@@ -4,7 +4,7 @@
 
 Give your coding agent a Blender scene and a brief. It can work on a copy in the background, render previews, and inspect the exported file for problems that are easy to miss in the viewport.
 
-Start with [Blender Director](skills/blender-director/SKILL.md) for a project that spans several steps. Use [Blender Core](skills/blender-core/SKILL.md) to find a tool or check your Blender installation.
+Start with [Blender Director](blender-director/SKILL.md) for a project that spans several steps. Use [Blender Core](blender-core/SKILL.md) to find a tool or check your Blender installation.
 
 ## Two prompts to try
 
@@ -12,20 +12,20 @@ Start with [Blender Director](skills/blender-director/SKILL.md) for a project th
 
 > Open `fan.blend` and save a working copy. Spin the separate Rotor object once every two seconds at 24 fps. Keep the hub fixed. Check that the rotor actually moves and that its speed stays constant across the loop. Render four quarter-turn previews.
 
-[Animation tools](skills/blender-animation/references/rigid-loops.md) can create the repeating action and measure pivot drift. A frozen rotor would match at both ends, so the motion check matters.
+[Animation tools](blender-animation/references/rigid-loops.md) can create the repeating action and measure pivot drift. A frozen rotor would match at both ends, so the motion check matters.
 
 ### Catch a broken game export
 
 > Compare `robot.glb` with `robot-approved.glb`. Check that the base color textures are still embedded and the Walk clip has the same duration and targets. List any differences and leave both files untouched.
 
-[GLB delivery checks](skills/blender-export-pipelines/references/glb-delivery.md) inspect the exported data directly. They can flag a missing texture even when the material name survives.
+[GLB delivery checks](blender-export-pipelines/references/glb-delivery.md) inspect the exported data directly. They can flag a missing texture even when the material name survives.
 
 ## Install
 
 Use Python 3.9+ and a local Blender installation. Put `blender` on your PATH or set `BLENDER_EXE` to the full executable path. No Blender add-on is required for background jobs.
 
 1. [Download the ZIP](https://github.com/nikolailiev22-bot/blender-superpowers/archive/refs/heads/main.zip) and extract it, or run `git clone https://github.com/nikolailiev22-bot/blender-superpowers.git`.
-2. Copy the **contents** of `skills/` into one destination below. Create the directory if needed. Keep the skill folders together and compare any existing files before replacing them.
+2. Copy the **32 folders** at the repository root (`blender-*` and `world-on-edge-map-art`) into one destination below. Create the directory if needed. Keep the skill folders together with `LICENSE` and `PACK-GUIDE.md` and compare any existing files before replacing them.
 3. Start a new session in your project and try the command below.
 
 | Agent | This project | All your projects | First prompt |
@@ -40,12 +40,12 @@ For example, a project install in Codex should give you `.agents/skills/blender-
 From the repository root, run these commands with `python` or `python3`.
 
 ```sh
-python skills/blender-core/tests/check_pack.py
-python skills/blender-core/scripts/run_in_blender.py --tool env_report -- --limit 5
+python blender-core/tests/check_pack.py
+python blender-core/scripts/run_in_blender.py --tool env_report -- --limit 5
 ```
 
-The first command validates the pack. The second starts Blender in the background and reports the active build. See the [pack guide](skills/README.md) and [v3.1 test notes](skills/REVIEW-v3.1.md) for more checks.
+The first command validates the pack. The second starts Blender in the background and reports the active build. See the [pack guide](PACK-GUIDE.md) and [v3.1 test notes](REVIEW-v3.1.md) for more checks.
 
 ## Credits and license
 
-Blender Superpowers builds on [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills) and [arjun988/blender-skills](https://github.com/arjun988/blender-skills). The [source history and original notices](skills/README.md#provenance) document the contributions and changes. Distributed under the [MIT License](LICENSE).
+Blender Superpowers builds on [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills) and [arjun988/blender-skills](https://github.com/arjun988/blender-skills). The [source history and original notices](PACK-GUIDE.md#provenance) document the contributions and changes. Distributed under the [MIT License](LICENSE).
