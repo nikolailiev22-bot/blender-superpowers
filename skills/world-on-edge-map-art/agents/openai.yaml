@@ -1,0 +1,4 @@
+interface:
+  display_name: "World on Edge Art"
+  short_description: "Build and test campaign miniatures and regional scenes"
+  default_prompt: "Use $world-on-edge-map-art to choose the right game renderer, preserve its asset format and verify this model in play."

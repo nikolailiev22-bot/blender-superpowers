@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blender Director"
+  short_description: "Plan assets, match references and review each delivery"
+  default_prompt: "Use $blender-director to choose an asset workflow and verify it at the intended size."

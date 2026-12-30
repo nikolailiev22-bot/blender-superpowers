@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blender Art Direction"
+  short_description: "Define a visual style for a model, scene or game"
+  default_prompt: "Use $blender-art-direction to set a visual style and compare the first asset against it."

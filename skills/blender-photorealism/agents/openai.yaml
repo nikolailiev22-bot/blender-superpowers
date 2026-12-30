@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blender Photorealism"
+  short_description: "Refine scale, surface, light and camera realism in Blender"
+  default_prompt: "Use $blender-photorealism to identify the strongest visual giveaway at delivery size, fix it on a copy and compare the result under a second light."
